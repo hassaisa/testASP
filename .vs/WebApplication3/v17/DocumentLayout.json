@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CSharp\\WebApplication3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC23AEF7-BC9A-42D0-AE80-48CC014768BF}|WebApplication3\\WebApplication3.csproj|c:\\csharp\\webapplication3\\webapplication3\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC23AEF7-BC9A-42D0-AE80-48CC014768BF}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC23AEF7-BC9A-42D0-AE80-48CC014768BF}|WebApplication3\\WebApplication3.csproj|c:\\csharp\\webapplication3\\webapplication3\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{AC23AEF7-BC9A-42D0-AE80-48CC014768BF}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC23AEF7-BC9A-42D0-AE80-48CC014768BF}|WebApplication3\\WebApplication3.csproj|c:\\csharp\\webapplication3\\webapplication3\\default.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC23AEF7-BC9A-42D0-AE80-48CC014768BF}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\default.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|WebApplication3||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC23AEF7-BC9A-42D0-AE80-48CC014768BF}|WebApplication3\\WebApplication3.csproj|c:\\csharp\\webapplication3\\webapplication3\\bundle.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AC23AEF7-BC9A-42D0-AE80-48CC014768BF}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\bundle.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WebApplication3",
+              "DocumentMoniker": "C:\\CSharp\\WebApplication3\\WebApplication3\\WebApplication3.csproj",
+              "RelativeDocumentMoniker": "WebApplication3\\WebApplication3.csproj",
+              "ToolTip": "C:\\CSharp\\WebApplication3\\WebApplication3\\WebApplication3.csproj",
+              "RelativeToolTip": "WebApplication3\\WebApplication3.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-02T18:15:02.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Bundle.config",
+              "DocumentMoniker": "C:\\CSharp\\WebApplication3\\WebApplication3\\Bundle.config",
+              "RelativeDocumentMoniker": "WebApplication3\\Bundle.config",
+              "ToolTip": "C:\\CSharp\\WebApplication3\\WebApplication3\\Bundle.config",
+              "RelativeToolTip": "WebApplication3\\Bundle.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-06-02T18:14:57.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\CSharp\\WebApplication3\\WebApplication3\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Default.aspx.cs",
+              "ToolTip": "C:\\CSharp\\WebApplication3\\WebApplication3\\Default.aspx.cs",
+              "RelativeToolTip": "WebApplication3\\Default.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T18:13:44.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Default.aspx.designer.cs",
+              "DocumentMoniker": "C:\\CSharp\\WebApplication3\\WebApplication3\\Default.aspx.designer.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Default.aspx.designer.cs",
+              "ToolTip": "C:\\CSharp\\WebApplication3\\WebApplication3\\Default.aspx.designer.cs",
+              "RelativeToolTip": "WebApplication3\\Default.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T18:13:48.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\CSharp\\WebApplication3\\WebApplication3\\Default.aspx",
+              "RelativeDocumentMoniker": "WebApplication3\\Default.aspx",
+              "ToolTip": "C:\\CSharp\\WebApplication3\\WebApplication3\\Default.aspx",
+              "RelativeToolTip": "WebApplication3\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-02T18:12:48.624Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
